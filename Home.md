@@ -76,6 +76,7 @@ Users can go to another students profile page view
 ### 2.4 Assumptions and Dependencies
 
 The product assumes the following:
+
 ● A user is a current Fresno State Student with access to their Fresno State email address
 ● A user has access to a mobile or desktop device to access the web application
 ● A user’s device has internet access capabilities
