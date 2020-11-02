@@ -5,7 +5,7 @@
 ## 1.1 Purpose
 
 The purpose of this document is to present a detailed description of the Web Application.
-This is made only for Fresno State students.The user is for students of Fresno State who want
+This is made only for Fresno State students. The user is for students of Fresno State who want
 to give up items that will help other students especially for those in dorms and others who are
 tight on spending but still need required materials for certain classes. This is an avenue to help
 find what they’re looking for and create a system in which it’s through a familiar environment
@@ -33,9 +33,10 @@ database.
 ```
 User - Person that can create listings and forum
 posts
-Admin - Person who has ability to moderate listings
-and forum posts by removing listings and
-posts. As well as banning users.
+
+Admin - Person who has ability to moderate listings and forum posts by removing listings and posts.
+As well as banning users.
+
 Database - Collection of all information within web application
 ```
 ### 1.4 Overview
@@ -75,7 +76,7 @@ Users can go to another students profile page view
 
 ### 2.4 Assumptions and Dependencies
 
-The product assumes the following:
+The product assumes the following:<br/>
 ● A user is a current Fresno State Student with access to their Fresno State email address
 
 ● A user has access to a mobile or desktop device to access the web application
@@ -87,95 +88,87 @@ The product assumes the following:
 
 ### 3.1 Functional Requirements
 
-ID: FR1 - ​ **User/Admin Login Page**
-Description: The page where the user logs in.
-Rationale: The user needs a page to verify they are the person that is logging into their account.
+ID: FR1 - ​ **User/Admin Login Page**<br/>
+Description: The page where the user logs in.<br/>
+Rationale: The user needs a page to verify they are the person that is logging into their account.<br/>
 Dependency: None
 
-ID: FR2 - ​ **User Registration Page**
+ID: FR2 - ​ **User Registration Page**<br/>
 Description: The user can access the registration page through the login page. The user will
-provide their Fresno State email and a password to register.
-Rationale: For the user to register for the web application
+provide their Fresno State email and a password to register.<br/>
+Rationale: For the user to register for the web application.<br/>
 Dependency: None
 
-ID: FR3 - ​ **Homepage**
-Description: The landing page after login for the user.
-Rationale: A general page that the user can navigate to other features to.
+ID: FR3 - ​ **Homepage**<br/>
+Description: The landing page after login for the user.<br/>
+Rationale: A general page that the user can navigate to other features to.<br/>
 Dependency: FR1
 
-ID: FR4 - ​ **Navigation Bar**
-Description: A bar on the near top of the web page to indicate shortcuts to other pages of their
-choosing
-Rationale: Provide ease of access to other pages on the application
+ID: FR4 - ​ **Navigation Bar**<br/>
+Description: A bar on the near top of the web page to indicate shortcuts to other pages of their choosing.<br/>
+Rationale: Provide ease of access to other pages on the application.<br/>
 Dependency: FR3
 
-ID: FR5 - ​ **Create Donation Post**
-Description: The user will be able to create a donation post by inputting a subject, description
-and image.
-Rationale: Users need to be able to create listings for their donations.
+ID: FR5 - ​ **Create Donation Post**<br/>
+Description: The user will be able to create a donation post by inputting a subject, description and image.<br/>
+Rationale: Users need to be able to create listings for their donations.<br/>
 Dependency: FR4
 
-ID: FR6 - ​ **Create Forum Post**
-Description: The user will be able to a forum post by inputting a subject and description and
-optionally add images.
-Rationale: The user needs to be able to create listings for their donations.
+ID: FR6 - ​ **Create Forum Post**<br/>
+Description: The user will be able to a forum post by inputting a subject and description and optionally add images.<br/>
+Rationale: The user needs to be able to create listings for their donations.<br/>
 Dependency: FR4
 
-ID: FR7 - ​ **View Donation Listings**
-Description: The user will be able to view all available donation listings and interact with them.
-Rationale: The user needs to be able to see the donation listings in order to show interest in
-them.
+ID: FR7 - ​ **View Donation Listings**<br/>
+Description: The user will be able to view all available donation listings and interact with them.<br/>
+Rationale: The user needs to be able to see the donation listings in order to show interest in them.<br/>
 Dependency: FR4
 
 
-ID: FR8 - ​ **View Forum Posts**
-Description: The user will be able view all available forums posts based on the category picked
-and interact with them.
-Rationale: The user needs to be able to see the forum posts in order to interact with them.
+ID: FR8 - ​ **View Forum Posts**<br/>
+Description: The user will be able view all available forums posts based on the category picked and interact with them.<br/>
+Rationale: The user needs to be able to see the forum posts in order to interact with them.<br/>
 Dependency: FR4
 
-ID: FR9 - ​ **Delete Donation Post**
-Description: The user and admin will have the ability to delete a post.
-Rationale: To have a more ease of access for what’s current and having unwanted posts
+ID: FR9 - ​ **Delete Donation Post**<br/>
+Description: The user and admin will have the ability to delete a post.<br/>
+Rationale: To have a more ease of access for what’s current and having unwanted posts.<br/>
 Dependency: FR7
 
-ID: FR10 - ​ **Delete Forum Post**
-Description: The user and admin will have the ability to delete a post.
-Rationale: To have a more ease of access for what’s current and having unwanted posts
+ID: FR10 - ​ **Delete Forum Post**<br/>
+Description: The user and admin will have the ability to delete a post.<br/>
+Rationale: To have a more ease of access for what’s current and having unwanted posts.<br/>
 Dependency: FR8
 
-ID: FR11 - ​ **Profile**
-Description: The user can access their profile from the navigation bar and will contain
-information they input into the web application.
-Rationale: The user needs be able to view their information
+ID: FR11 - ​ **Profile**<br/>
+Description: The user can access their profile from the navigation bar and will contain information they input into the web application.<br/>
+Rationale: The user needs be able to view their information.<br/>
 Dependency: FR4
 
-ID: FR12 - ​ **Edit Profile**
-Description: Users will be able to change their profile information through their profile.
-Rationale: The user needs to be able to update their profile
+ID: FR12 - ​ **Edit Profile**<br/>
+Description: Users will be able to change their profile information through their profile.<br/>
+Rationale: The user needs to be able to update their profile.<br/>
 Dependency: FR11
 
-ID: FR13 - ​ **Send Messages**
-Description: Users will be able to send messages to other users based on Donation Listings or
-Forum Posts.
-Rationale: The user needs to be able to interact with other users
+ID: FR13 - ​ **Send Messages**<br/>
+Description: Users will be able to send messages to other users based on Donation Listings or Forum Posts.<br/>
+Rationale: The user needs to be able to interact with other users.<br/>
 Dependency: FR7, FR8
 
-ID: FR14 - ​ **View Messages**
-Description: User will be able to view messages sent or received from their profile
-Rationale: To be able to access message activity
+ID: FR14 - ​ **View Messages**<br/>
+Description: User will be able to view messages sent or received from their profile.<br/>
+Rationale: To be able to access message activity.<br/>
 Dependency: FR11
 
 ### 3.2 Non-Functional Requirements
 
-ID: FR1 - ​ **Device Requirements**
+ID: FR1 - ​ **Device Requirements**<br/>
 Description: A device capable of accessing the internet and web browsing at a consistent and
 stable performance otherwise the website may not function properly or function at all.
 
-ID: FR2 - ​ **Internet**
+ID: FR2 - ​ **Internet**<br/>
 Description: An internet connection is required to access the web application.
 
-ID: FR3 - ​ **School email**
+ID: FR3 - ​ **School email**<br/>
 Description: A school email is required for sign up to the web application in order to verify that
 users are from the school.
-
