@@ -39,7 +39,7 @@ As well as banning users.
 
 Database - Collection of all information within web application
 ```
-### 1.4 Overview
+## 1.4 Overview
 
 This wiki will encompass a detailed description of all the components and functionality of this
 web application. This wiki will explain the web application’s functionality, the needs of the users,
