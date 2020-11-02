@@ -63,16 +63,16 @@ post onto the website.
 
 ### 2.3 User Needs
 
-Users log in with their Fresno State credentials and there is a check made to verify.
-Users can look for certain product based on a categories displayed by the website
-Users can click on product they’re looking for and message user
-Users can not travel to space using this web application... yet
-Users can post a product they’re donating with a picture required by the user
-Users can go to forums and search by class subject
+Users log in with their Fresno State credentials and there is a check made to verify.<br/>
+Users can look for certain product based on a categories displayed by the website <br/>
+Users can click on product they’re looking for and message user <br/>
+Users can not travel to space using this web application... yet <br/>
+Users can post a product they’re donating with a picture required by the user <br/>
+Users can go to forums and search by class subject <br/>
 Users can post on the forum which requires a subject and category with the ability to post an
-image (jpeg or png).
-Users can go to their profile page and edit their profile
-Users can go to another students profile page view
+image (jpeg or png). <br/>
+Users can go to their profile page and edit their profile <br/>
+Users can go to another students profile page view <br/>
 
 ### 2.4 Assumptions and Dependencies
 
