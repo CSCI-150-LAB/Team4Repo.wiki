@@ -101,70 +101,70 @@ Dependency: None
 ID: FR3 - ​ **Homepage**
 Description: The landing page after login for the user.
 Rationale: A general page that the user can navigate to other features to.
-Dependency: FR
+Dependency: FR1
 
 ID: FR4 - ​ **Navigation Bar**
 Description: A bar on the near top of the web page to indicate shortcuts to other pages of their
 choosing
 Rationale: Provide ease of access to other pages on the application
-Dependency: FR
+Dependency: FR3
 
 ID: FR5 - ​ **Create Donation Post**
 Description: The user will be able to create a donation post by inputting a subject, description
 and image.
 Rationale: Users need to be able to create listings for their donations.
-Dependency: FR
+Dependency: FR4
 
 ID: FR6 - ​ **Create Forum Post**
 Description: The user will be able to a forum post by inputting a subject and description and
 optionally add images.
 Rationale: The user needs to be able to create listings for their donations.
-Dependency: FR
+Dependency: FR4
 
 ID: FR7 - ​ **View Donation Listings**
 Description: The user will be able to view all available donation listings and interact with them.
 Rationale: The user needs to be able to see the donation listings in order to show interest in
 them.
-Dependency: FR
+Dependency: FR4
 
 
 ID: FR8 - ​ **View Forum Posts**
 Description: The user will be able view all available forums posts based on the category picked
 and interact with them.
 Rationale: The user needs to be able to see the forum posts in order to interact with them.
-Dependency: FR
+Dependency: FR4
 
 ID: FR9 - ​ **Delete Donation Post**
 Description: The user and admin will have the ability to delete a post.
 Rationale: To have a more ease of access for what’s current and having unwanted posts
-Dependency: FR
+Dependency: FR7
 
 ID: FR10 - ​ **Delete Forum Post**
 Description: The user and admin will have the ability to delete a post.
 Rationale: To have a more ease of access for what’s current and having unwanted posts
-Dependency: FR
+Dependency: FR8
 
 ID: FR11 - ​ **Profile**
 Description: The user can access their profile from the navigation bar and will contain
 information they input into the web application.
 Rationale: The user needs be able to view their information
-Dependency: FR
+Dependency: FR4
 
 ID: FR12 - ​ **Edit Profile**
 Description: Users will be able to change their profile information through their profile.
 Rationale: The user needs to be able to update their profile
-Dependency: FR
+Dependency: FR11
 
 ID: FR13 - ​ **Send Messages**
 Description: Users will be able to send messages to other users based on Donation Listings or
 Forum Posts.
 Rationale: The user needs to be able to interact with other users
-Dependency: FR7, FR
+Dependency: FR7, FR8
 
 ID: FR14 - ​ **View Messages**
 Description: User will be able to view messages sent or received from their profile
 Rationale: To be able to access message activity
-Dependency: FR
+Dependency: FR11
 
 ### 3.2 Non-Functional Requirements
 
@@ -178,3 +178,4 @@ Description: An internet connection is required to access the web application.
 ID: FR3 - ​ **School email**
 Description: A school email is required for sign up to the web application in order to verify that
 users are from the school.
+
