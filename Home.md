@@ -66,7 +66,6 @@ post onto the website.
 Users log in with their Fresno State credentials and there is a check made to verify.<br/>
 Users can look for certain product based on a categories displayed by the website <br/>
 Users can click on product they’re looking for and message user <br/>
-Users can not travel to space using this web application... yet <br/>
 Users can post a product they’re donating with a picture required by the user <br/>
 Users can go to forums and search by class subject <br/>
 Users can post on the forum which requires a subject and category with the ability to post an
