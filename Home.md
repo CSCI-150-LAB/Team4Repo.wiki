@@ -176,5 +176,5 @@ ID: FR2 - ​ **Internet**<br/>
 Description: An internet connection is required to access the web application.
 
 ID: FR3 - ​ **School email**<br/>
-Description: A school email is required for sign up to the web application in order to verify that
+Description: A Fresno State school email is required to sign up to the web application in order to verify that
 users are from the school.
