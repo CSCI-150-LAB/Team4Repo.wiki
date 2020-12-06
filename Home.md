@@ -179,4 +179,4 @@ stable performance otherwise the website may not function properly or function a
 **Description**: A Fresno State school email is required to sign up to the web application in order to verify that
 users are from the school.
 
-https://media.discordapp.net/attachments/784918056546992200/784946311191330866/Use_Case_Diagram.jpeg?width=782&height=523
+![](https://media.discordapp.net/attachments/784918056546992200/784946311191330866/Use_Case_Diagram.jpeg?width=782&height=523)
