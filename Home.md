@@ -182,4 +182,4 @@ users are from the school.
 **ID** FR4 - **Password Encryption**<br/>
 **Description**: When a user creates a password, that password is then hashed and sent to the database
 
-![](https://user-images.githubusercontent.com/70241099/101268913-a1057200-371d-11eb-8ab4-dfd3236f94f9.jpeg)
+![](https://user-images.githubusercontent.com/70241099/101269883-432a5780-3728-11eb-8f8e-a3e55cf95c2b.jpeg)
