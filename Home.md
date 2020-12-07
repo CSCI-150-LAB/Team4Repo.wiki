@@ -183,6 +183,24 @@ users are from the school.
 **Description**: When a user creates a password, that password is then hashed and sent to the database
 
 
-
 ### Use Case Diagram:
-![](https://user-images.githubusercontent.com/70241099/101269883-432a5780-3728-11eb-8f8e-a3e55cf95c2b.jpeg)
+
+![](https://user-images.githubusercontent.com/70241099/101297443-e7220a80-37dd-11eb-9ae4-a7da39844fce.jpeg)
+
+![](https://user-images.githubusercontent.com/70241099/101297673-01101d00-37df-11eb-9d9a-9ae5a46b7cab.jpeg)
+
+![](https://user-images.githubusercontent.com/70241099/101297677-079e9480-37df-11eb-82fa-ba47208883c4.jpeg)
+
+
+### UML Class Diagram:
+
+![](https://user-images.githubusercontent.com/70241099/101298065-05d5d080-37e1-11eb-8c50-baaf10280678.jpeg)
+
+
+### WireFrames:
+
+![](https://user-images.githubusercontent.com/70241099/101299004-53ecd300-37e5-11eb-8206-2aab50585f91.jpeg)
+
+![](https://user-images.githubusercontent.com/70241099/101299008-58b18700-37e5-11eb-914b-345c7649a4b7.jpeg)
+
+![](https://user-images.githubusercontent.com/70241099/101299014-5bac7780-37e5-11eb-99c4-579d615663d2.jpeg)
