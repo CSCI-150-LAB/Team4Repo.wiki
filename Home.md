@@ -68,9 +68,8 @@ Users can look for a certain product based on categories displayed by the websit
 Users can click on the product they’re looking for and message user <br/>
 Users can post a product they’re donating with a picture required by the user <br/>
 Users can go to forums and search by class subject <br/>
-Users can post on the forum which requires a subject and category with the ability to post an
-image (jpeg or png) tied to the post. The image is not required to post a forum. <br/>
-Users can post a donation that requires three pictures, the category listed from the drop menu, and a small description. <br/>
+Users can post on the forum which requires a subject and category. <br/>
+Users can post a donation that requires a picture, the category listed from the drop menu, and a small description. <br/>
 Users can go to their profile page and edit their profile <br/>
 Users can go to another students profile page view <br/>
 
