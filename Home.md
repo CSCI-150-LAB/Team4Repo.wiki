@@ -181,6 +181,9 @@ users are from the school.
 **ID** FR4 - **Password Encryption**<br/>
 **Description**: When a user creates a password, that password is then hashed and sent to the database
 
+**ID** FR5 - **Password Verification**<br/>
+**Description**: Sends a verification to the email to be able to access the web application
+
 
 ### Use Case Diagram:
 
