@@ -31,7 +31,7 @@ database.
 ## 1.3 Definitions
 
 ```
-User - Person that can create listings and forum
+User - Person that can create listings and forum and delete their own post 
 posts
 
 Admin - Person who has ability to moderate listings and forum posts by removing listings and posts.
@@ -120,7 +120,7 @@ provide their Fresno State email and a password to register.<br/>
 **Dependency**: FR4, FR1, FR3
 
 **ID**: FR7 - ​ **Create Forum Post**<br/>
-**Description**: The user will be able to create a forum post by choosing from a menu of class subjects, inputting a subject, description, and one image. The image posted can be only jpg or png and is optional to the user if they want to place an image with their post <br/>
+**Description**: The user will be able to create a forum post by choosing from a menu of class subjects, inputting a subject, description.
 **Rationale**: The user needs to be able to create posts for their forums.<br/>
 **Dependency**: FR4, FR1, FR3
 
