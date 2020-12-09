@@ -187,7 +187,9 @@ users are from the school.
 
 ### Use Case Diagram:
 
-![](https://user-images.githubusercontent.com/70241099/101297443-e7220a80-37dd-11eb-9ae4-a7da39844fce.jpeg)
+![](https://user-images.githubusercontent.com/63671088/101663051-11064780-39ff-11eb-891e-6f654bf6e7c0.jpeg)
+
+### Sequence Diagrams:
 
 ![](https://user-images.githubusercontent.com/70241099/101297673-01101d00-37df-11eb-9d9a-9ae5a46b7cab.jpeg)
 
